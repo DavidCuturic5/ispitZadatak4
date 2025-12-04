@@ -1,0 +1,7 @@
+C:\Users\Ucenik\source\repos\Zadatak4\Zadatak4\bin\Debug\Zadatak4.exe.config
+C:\Users\Ucenik\source\repos\Zadatak4\Zadatak4\bin\Debug\Zadatak4.exe
+C:\Users\Ucenik\source\repos\Zadatak4\Zadatak4\bin\Debug\Zadatak4.pdb
+C:\Users\Ucenik\source\repos\Zadatak4\Zadatak4\obj\Debug\Zadatak4.csproj.AssemblyReference.cache
+C:\Users\Ucenik\source\repos\Zadatak4\Zadatak4\obj\Debug\Zadatak4.csproj.CoreCompileInputs.cache
+C:\Users\Ucenik\source\repos\Zadatak4\Zadatak4\obj\Debug\Zadatak4.exe
+C:\Users\Ucenik\source\repos\Zadatak4\Zadatak4\obj\Debug\Zadatak4.pdb
